@@ -1,0 +1,18 @@
+{
+    "name": "Birkaut.Data",
+    "rootNamespace": "",
+    "references": [
+        "GUID:5e371283efae4a845bfed96455c219f3",
+        "GUID:ffde893169b16c3498b2efd0cc43a39f",
+        "GUID:ef304e06d0daeda4da2653c06fc0693e"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

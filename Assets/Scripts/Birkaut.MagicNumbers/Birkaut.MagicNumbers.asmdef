@@ -1,0 +1,16 @@
+{
+    "name": "Birkaut.MagicNumbers",
+    "rootNamespace": "Birkaut.MagicNumbers",
+    "references": [
+        "GUID:5e371283efae4a845bfed96455c219f3"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,22 @@
+{
+    "name": "Core",
+    "rootNamespace": "Birkaut.Core",
+    "references": [
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "Enums",
+        "Birkaut.Lib",
+        "Birkaut.MagicNumbers",
+        "Birkaut.Data",
+        "Birkaut.Sound"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
